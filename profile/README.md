@@ -45,12 +45,12 @@ How we do it:
 | iOS | [Objective-C](https://github.com/approov/quickstart-ios-objectivec-nsurlsession), [Swift URLSession](https://github.com/approov/quickstart-ios-swift-urlsession), [Swift Alamofire](https://github.com/approov/quickstart-ios-swift-alamofire), [WebView](https://github.com/approov/approov-service-ios-webview)|
 | Cross-platform | [React Native](https://github.com/approov/quickstart-react-native), [Flutter Httpclient](https://github.com/approov/quickstart-flutter-httpclient), [Cordova](https://github.com/approov/quickstart-cordova-advancedhttp), [Unity](https://github.com/approov/quickstart-unity-web-request) |
 
-### Service layers
-Approov service layers are wrappers for the [Approov SDK](https://github.com/approov/approov-ios-sdk) to enable easy integration with your build. 
+### Packages (formerly service layers)
+Approov packages are wrappers for the [Approov SDK](https://github.com/approov/approov-ios-sdk) to enable easy integration with your build. 
 
 Some popular examples include: [React Native](https://github.com/approov/approov-service-react-native), [URL Session](https://github.com/approov/approov-service-nsurlsession), [OK Http](https://github.com/approov/approov-service-okhttp), [Volley](https://github.com/approov/approov-service-volley), [Retrofit](https://github.com/approov/approov-service-retrofit), [Android WebView](https://github.com/approov/approov-service-android-webview), [Https Url Connection](https://github.com/approov/approov-service-httpsurlconn), [Alamofire](https://github.com/approov/approov-service-alamofire), and many more! 
 
-Our service layers are all open source. If you're looking for one in particular, you'll find them all when searching our organization on GitHub.
+Our packages are all open source. If you're looking for one in particular, you'll find them all when searching our organization on GitHub.
 
 
 ### Backend and API verification 
@@ -67,6 +67,7 @@ Use these examples to validate Approov tokens before allowing traffic to reach p
 ## Documentation and resources 
 
 - Developer docs: https://approov.io/docs/
+- Approov Beta: https://github.com/approov-beta
 - Quickstarts: https://approov.io/resource/quickstarts/
 - Changelog: https://approov.io/changelog
 - Blog: https://blog.approov.io/
